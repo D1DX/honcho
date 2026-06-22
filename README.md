@@ -1,4 +1,4 @@
-> **D1DX fork** — tracking upstream [plastic-labs/honcho](https://github.com/plastic-labs/honcho) for the D1DX self-hosted deployment on vultr-honcho (see `platforms/honcho/CLAUDE.md` in the D1DX monorepo). No D1DX-specific patches today; the fork exists as a durability hedge so D1DX's production memory plane survives an upstream takedown or breaking-change cycle. Sync cadence: ad-hoc, when D1DX bumps the deployed image. Issues / PRs against this repo are mostly out-of-scope — please file them against upstream.
+> **D1DX fork** — tracking upstream [plastic-labs/honcho](https://github.com/plastic-labs/honcho) for a self-hosted deployment. No fork-specific patches today; sync is ad-hoc, when the deployed image is bumped. Issues / PRs against this repo are mostly out-of-scope — please file them against upstream.
 
 ---
 
