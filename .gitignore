@@ -193,3 +193,9 @@ metrics.jsonl
 AGENTS.md
 lancedb_data/
 grafana-data/
+credentials.json
+*.har
+*.pem
+*.key
+GEMINI.md
+.gemini/settings.json
